@@ -6,7 +6,7 @@ It can also be used to demonstrate Drupal without CiviCRM, and to demonstrate ho
 
 For each major version of Drupal, there are plain Drupal and CiviCRM versions. Only those that have been tested will be documented below.
 
-##Drupal 7
+## Drupal 7
 
 The Drupal 7 version is based on the [Docker Official Image of drupal](https://hub.docker.com/_/drupal/).
 
