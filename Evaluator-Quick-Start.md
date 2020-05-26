@@ -40,6 +40,8 @@ Those volumes are where your database and sites/default/ file systems live.
 <code>vsite/evaluate.env</code> and edit VSITE_DOMAIN.
 Yes, there's a reason I chose "1978", left as an exercise to the reader.
 
+8. Ready to try to change evaluate.env? Your best bet is to copy it to newproject.env and edit the COMPOSE_PROJECT_NAME to newproject (i.e. they have to match). You'll have to give it a different port to operate on if you want it running at the same time. And you'll use something like "bash compose.sh newproject up" to get it up.
+
 ## Drupal 7
 
 The Drupal 7 version is based on the [Docker Official Image of drupal](https://hub.docker.com/_/drupal/).
@@ -58,7 +60,7 @@ This will generate a working but empty Drupal site, using the configuration in t
 
 ### Drupal 7 with CiviCRM
 
-1. Clone the repository, civicrm-5 branch.
+1. Clone the repository, civicrm-5 branch. For example, you could "git checkout civicrm-5" after the initial clone.
 
 2. cd to the project directory and run "bash stack-generate.sh 7/apache compose"
 
